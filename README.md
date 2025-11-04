@@ -1,0 +1,3 @@
+Hello World It's Nov 05 2025
+Let's Start Learning Python...
+//////////////////////////////
